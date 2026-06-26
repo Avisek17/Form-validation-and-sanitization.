@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Registration Form</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+    <form id="registrationForm" novalidate>
+        <h2>Student Registration</h2>
+        <div class="input-group">
+            <label>Full Name</label>
+            <input
+                type="text"
+                id="fullname"
+                autocomplete="off">
+            <small></small>
+        </div>
+
+        <div class="input-group">
+            <label>Email</label>
+            <input
+                type="email"
+                id="email"
+                autocomplete="off">
+            <small></small>
+        </div>
+
+        <div class="input-group">
+            <label>Student ID</label>
+            <input
+                type="text"
+                id="studentId"
+                autocomplete="off">
+            <small></small>
+        </div>
+
+        <div class="input-group">
+            <label>Department</label>
+
+            <select id="department">
+                <option value="">Select Department</option>
+                <option>Computer Science</option>
+                <option>Information Technology</option>
+                <option>Electronics</option>
+                <option>Business</option>
+                <option>Civil Engineering</option>
+            </select>
+
+            <small></small>
+        </div>
+
+        <div class="input-group">
+            <label>Password</label>
+            <input
+                type="password"
+                id="password">
+            <small></small>
+        </div>
+
+        <div class="input-group">
+            <label>Confirm Password</label>
+            <input
+                type="password"
+                id="confirmPassword">
+            <small></small>
+        </div>
+
+        <div class="checkbox-group">
+            <input
+                type="checkbox"
+                id="terms">
+
+            <label for="terms">
+                I accept Terms & Conditions
+            </label>
+
+            <small></small>
+        </div>
+
+        <button type="submit">
+            Register
+        </button>
+
+        <p id="success"></p>
+
+    </form>
+
+</div>
+
+<script type="module" src="script.js"></script>
+
+</body>
+</html>
